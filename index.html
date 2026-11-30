@@ -2237,7 +2237,7 @@ bindRail();
     var q = new URLSearchParams(location.search);
     if(!q.has('src')) return;
     try{ if(sessionStorage.getItem('qrLogged') === '1') return; }catch(e){}
-    var API = "https://script.google.com/macros/s/AKfycbz6-2txbuJk2l3xJCWM7KoemrFPM-rpZuxvcd2A8Jk126LTu5qhBZgup7dicVsA3649/exec", SLUG = "chunmei";
+    var API = "https://ecard-ops-api.pages.dev", SLUG = "chunmei";
     if(!API || !SLUG) return;
     try{ sessionStorage.setItem('qrLogged', '1'); }catch(e){}
     var body = JSON.stringify({slug:SLUG, target:'qr_scan', uid:'',
@@ -2266,7 +2266,7 @@ bindRail();
    另送 ua（排除自動化流量用）與 ref（來源管道標記，連結自己帶 ?ref= 或 utm_source） */
 (function(){
   try{
-    var API = "https://script.google.com/macros/s/AKfycbz6-2txbuJk2l3xJCWM7KoemrFPM-rpZuxvcd2A8Jk126LTu5qhBZgup7dicVsA3649/exec", SLUG = "chunmei";
+    var API = "https://ecard-ops-api.pages.dev", SLUG = "chunmei";
     if(!API || !SLUG) return;
     /* 匿名裝置碼：只存在瀏覽器本機（localStorage），用來算「不重複人數」；不含任何個資 */
     var DID = '';
